@@ -1,0 +1,7 @@
+Cartesian integral, two signs, independence and three negative controls OK
+20 Laurent monomials, Euler signs and reciprocal exponents OK
+tie 0 orders 0 4 ratio power 5 coefficient w**3/6
+tie 1 orders 3 3 ratio power 1 coefficient 3/w
+tie 2 orders 2 2 ratio power 1 coefficient 2/w
+tie 3 orders 1 1 ratio power 1 coefficient 1/w
+16129 support pairs; 7 matched singleton pairs

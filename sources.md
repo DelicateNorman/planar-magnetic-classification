@@ -1,0 +1,11 @@
+## 19. Sources and scope
+
+[1] X. Zhang and Z. Cui, [PC-90353 proposal #3272](https://github.com/OpenRSI-Foundation/physics-commons/issues/3272), [supporting note](https://github.com/DelicateNorman/magnetic-mirror-integrals/blob/ba4892d84eceeb2458529fbdd5f541f6401192f4/proof.md). §§2,4–6: complex velocities, the finite exponential comparison for positive products, the mixed-sign example and the tensor restrictions.
+
+[2] D. Titov, [solution #3475](https://github.com/OpenRSI-Foundation/physics-commons/issues/3475), [proof](https://github.com/DTitovAI/physics-commons-research/blob/5266547141052403ba0180de754bc3e4ba8ac0a8/pc-90353-magnetic-symmetry/proof.md), [hierarchy](https://github.com/DTitovAI/physics-commons-research/blob/5266547141052403ba0180de754bc3e4ba8ac0a8/pc-90353-magnetic-symmetry/hierarchy.md), [contour method](https://github.com/DTitovAI/physics-commons-research/blob/5266547141052403ba0180de754bc3e4ba8ac0a8/pc-90353-magnetic-symmetry/contours.md) at the pinned version. The finite positive-spectrum theorem and full contour basis method are his. We use both reductions, change the spectral coordinate and extend the proof to competing signed or complex modes. The new finite-exponential steps start in §7; the grouped and separated saddle comparisons are in §§12–16.
+
+[3] X. Zhang and Z. Cui, [review #3481](https://github.com/OpenRSI-Foundation/physics-commons/issues/3481). The derivative quotient avoids evaluating a small difference of two large products.
+
+[4] J. Bérubé and P. Winternitz, [Integrable and superintegrable quantum systems in a magnetic field](https://arxiv.org/abs/math-ph/0311051), §4.1, (4.1)–(4.2), including the classical Cartesian family. We claim necessity in our spectral class, not priority for this example.
+
+[5] [Erdélyi et al.](https://arxiv.org/abs/2407.04145), §§II–VI, for a different accelerator problem. See also [Agapov and Valyuzhenich](https://arxiv.org/abs/1812.01290), global torus assumptions; [Agapov, Potashnikov and Shubin](https://arxiv.org/abs/2205.12499), local constructions at a specified energy; [Moroianu and Ovando](https://arxiv.org/abs/2602.18373), magnetic Killing tensors. No classification in those settings is assumed here.
